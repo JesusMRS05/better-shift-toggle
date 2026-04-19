@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "bettershifttoggle",
+	"version": "${version}",
+	"name": "Better Shift Toggle",
+	"description": "A Fabric mod that improves shift toggling by adding a hold threshold (so long presses don’t count as toggles) and disabling toggling while flying.",
+	"authors": [
+		"JesusMRS05"
+	],
+	"contact": {
+		"sources": "https://github.com/JesusMRS05/better-shift-toggle"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/bettershifttoggle/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.github.jesusmrs05.ExampleMod"
+		],
+		"client": [
+			"com.github.jesusmrs05.BetterShiftToggleClient"
+		]
+	},
+	"mixins": [
+		"bettershifttoggle.mixins.json",
+		{
+			"config": "bettershifttoggle.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
